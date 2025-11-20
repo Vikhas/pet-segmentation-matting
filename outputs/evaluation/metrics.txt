@@ -1,0 +1,6 @@
+PET PIPELINE EVALUATION METRICS
+===============================
+Samples evaluated: 200
+Mean IoU:        0.8369
+Mean Dice Score: 0.9068
+Mean MAE:        0.1164
